@@ -119,6 +119,7 @@ This repository contains links to different sources of computer science and deve
    - [ ] [Animata Design Components](https://animata.design/docs)
    - [ ] [Robot Toast](https://robot-toast.vercel.app/)
    - [ ] [Boneyard Skeleton](https://github.com/0xGF/boneyard)
+   - [ ] [Scrolltide Animated UI components](https://www.scrolltide.co/components)
 
 9) **AI**
    - [ ] [Emil Kowal Design Skill](https://emilkowal.ski/skill)
